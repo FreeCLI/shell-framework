@@ -2,7 +2,7 @@
  * Extension manifest types and validation (manifest schema v1).
  * Pointers only - no vendored extension source in shell-framework.
  *
- * Canon context: https://github.com/openshellorg/shell-architecture
+ * Canon context: https://github.com/FreeCLI/shell-architecture
  */
 module shell_framework.types;
 

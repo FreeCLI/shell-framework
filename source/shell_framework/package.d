@@ -1,5 +1,5 @@
 /**
- * OpenShellOrg shell-framework: modular extension host.
+ * FreeCLI shell-framework: modular extension host.
  *
  * Loads extension manifests from disk, discovers the core set listed in
  * `manifests/core.index.json`, and registers extensions in an in-process

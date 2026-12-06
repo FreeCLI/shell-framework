@@ -1,5 +1,5 @@
 /*
- * shell_framework.h - C ABI for OpenShellOrg shell-framework (D core).
+ * shell_framework.h - C ABI for FreeCLI shell-framework (D core).
  * Hand-written; must match source/shell_framework/capi.d.
  *
  * OWNERSHIP RULES

@@ -6,18 +6,18 @@
   "version": "0.0.0",
   "core": true,
   "runtime": "dub",
-  "repository": "https://github.com/openshellorg/prohelp",
+  "repository": "https://github.com/FreeCLI/prohelp",
   "dub": {
     "package": "prohelp",
     "configuration": "executable",
     "binary": "prohelp"
   },
   "cli": {
-    "repository": "https://github.com/openshellorg/prohelp-cli",
+    "repository": "https://github.com/FreeCLI/prohelp-cli",
     "binary": "prohelp"
   },
   "architecture": {
-    "doc": "https://github.com/openshellorg/shell-architecture/blob/main/docs/modules/ROOT/pages/prohelp-gutter.adoc",
-    "topics": ["prohelp-gutter", "open-shell"]
+    "doc": "https://github.com/FreeCLI/shell-architecture/blob/main/docs/modules/ROOT/pages/prohelp-gutter.adoc",
+    "topics": ["prohelp-gutter", "plush"]
   }
 }

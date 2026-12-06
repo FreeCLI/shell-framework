@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/openshellorg/shell-framework/blob/main/schemas/core-index.schema.json",
-  "title": "OpenShellOrg core extension index",
+  "$id": "https://github.com/FreeCLI/shell-framework/blob/main/schemas/core-index.schema.json",
+  "title": "FreeCLI core extension index",
   "type": "object",
   "required": ["manifests"],
   "properties": {

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://openshellorg.github.io/shell-framework/schemas/extension-manifest.schema.json",
-  "title": "OpenShellOrg extension manifest",
+  "$id": "https://github.com/FreeCLI/shell-framework/blob/main/schemas/extension-manifest.schema.json",
+  "title": "FreeCLI extension manifest",
   "description": "Pointer manifest for a shell extension. The host registers metadata and resolves an install surface (CLI on PATH, dub package name, or optional Node entry). Extension source stays in upstream repos.",
   "type": "object",
   "additionalProperties": false,

@@ -1,6 +1,6 @@
 # Contributing to shell-framework
 
-This repo is the **extension host** for OpenShellOrg. Architecture and thesis live in [shell-architecture](https://github.com/openshellorg/shell-architecture).
+This repo is the **extension host** for FreeCLI. Architecture and thesis live in [shell-architecture](https://github.com/FreeCLI/shell-architecture).
 
 ## Layout
 

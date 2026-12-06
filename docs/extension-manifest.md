@@ -9,7 +9,7 @@ See also: [distribution and runtime](distribution-and-runtime.md), [architecture
 | Field | Type | Description |
 |-------|------|-------------|
 | `schemaVersion` | `1` | Manifest revision |
-| `id` | string | Stable identifier (e.g. `openshellorg/prohelp`) |
+| `id` | string | Stable identifier (e.g. `openshellorg/prohelp`; migrating to a `freecli/` namespace is tracked separately) |
 | `name` | string | Display name |
 | `repository` | string | Canonical upstream repo URL |
 | `runtime` | `"dub"` \| `"node"` \| `"cli"` | How the host loads the extension |
@@ -28,7 +28,7 @@ See also: [distribution and runtime](distribution-and-runtime.md), [architecture
 
 ## Runtime rules
 
-- **`dub`** - OSO D extensions (e.g. Prohelp). Requires `dub.package` and `cli.binary`. Host checks `PATH`; user builds with dub upstream.
+- **`dub`** - FreeCLI D extensions (e.g. Prohelp). Requires `dub.package` and `cli.binary`. Host checks `PATH`; user builds with dub upstream.
 - **`cli`** - Preinstalled binary only.
 - **`node`** - Optional JS/TS modules. The D host validates `node.entry` and reports the extension as not applicable; a Node host loads it through the planned Node binding.
 

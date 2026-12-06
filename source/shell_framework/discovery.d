@@ -149,9 +149,9 @@ unittest
     assert(found.length == 1);
     assert(found[0].manifest.id == "openshellorg/prohelp");
     assert(found[0].manifest.runtime == ExtensionRuntime.dub);
-    assert(found[0].manifest.repository == "https://github.com/openshellorg/prohelp");
+    assert(found[0].manifest.repository == "https://github.com/FreeCLI/prohelp");
     assert(found[0].manifest.dub.package_ == "prohelp");
-    assert(found[0].manifest.cli.repository == "https://github.com/openshellorg/prohelp-cli");
+    assert(found[0].manifest.cli.repository == "https://github.com/FreeCLI/prohelp-cli");
 
     assert(discoverManifestDirectory(testRepoRoot).length == 0); // manifests/extensions has only a README
     assert(discoverManifestDirectory(testRepoRoot, buildPath("manifests", "core")).length == 1);

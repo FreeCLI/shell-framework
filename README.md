@@ -1,14 +1,14 @@
 # shell-framework
 
-**OpenShellOrg modular extension host** - manifests, discovery, registration, and **loading** (PATH resolution + CLI spawn) for shell extensions. The core is written in **D**; every other language reaches it through a small, stable **C ABI**.
+**FreeCLI modular extension host** - manifests, discovery, registration, and **loading** (PATH resolution + CLI spawn) for shell extensions. The core is written in **D**; every other language reaches it through a small, stable **C ABI**.
 
 ## Dual-repo model
 
-OpenShellOrg splits **architecture** from **implementation**:
+FreeCLI splits **architecture** from **implementation**:
 
 | Repository | Role |
 |------------|------|
-| [**shell-architecture**](https://github.com/openshellorg/shell-architecture) | **Canon** - thesis, Tool Runs, command channels, Antora docs, diagrams |
+| [**shell-architecture**](https://github.com/FreeCLI/shell-architecture) | **Canon** - thesis, Tool Runs, command channels, Antora docs, diagrams |
 | **shell-framework** (this repo) | **Extension host** - manifest schema, core registry, discovery, load + spawn APIs |
 
 Do not duplicate architecture docs here. See [docs/architecture-crosslinks.md](docs/architecture-crosslinks.md) for paired Antora pages.
@@ -37,7 +37,7 @@ Core extensions are registered **by manifest only**. The host does not embed the
 
 | Extension | Manifest | Upstream |
 |-----------|----------|----------|
-| Prohelp | [`manifests/core/prohelp.manifest.json`](manifests/core/prohelp.manifest.json) | [openshellorg/prohelp](https://github.com/openshellorg/prohelp) / CLI: [prohelp-cli](https://github.com/openshellorg/prohelp-cli) |
+| Prohelp | [`manifests/core/prohelp.manifest.json`](manifests/core/prohelp.manifest.json) | [FreeCLI/prohelp](https://github.com/FreeCLI/prohelp) / CLI: [prohelp-cli](https://github.com/FreeCLI/prohelp-cli) |
 
 ## Quick start (D)
 
@@ -100,8 +100,8 @@ See [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Related projects
 
-- [shell-architecture](https://github.com/openshellorg/shell-architecture) - canon docs
-- [prohelp](https://github.com/openshellorg/prohelp) - progressive CLI help (first core extension)
+- [shell-architecture](https://github.com/FreeCLI/shell-architecture) - canon docs
+- [prohelp](https://github.com/FreeCLI/prohelp) - progressive CLI help (first core extension)
 - [docs](https://github.com/openshellorg/docs) - SOS certification and org docs site
 
 ## License

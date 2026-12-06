@@ -1,9 +1,9 @@
 name "shell-framework"
-description "OpenShellOrg modular extension host: extension manifests, discovery, and registration, with a C ABI for other languages."
-authors "OpenShellOrg"
-copyright "Copyright (c) 2026 OpenShellOrg"
+description "FreeCLI modular extension host: extension manifests, discovery, and registration, with a C ABI for other languages."
+authors "FreeCLI"
+copyright "Copyright (c) 2026 FreeCLI"
 license "MIT"
-homepage "https://github.com/openshellorg/shell-framework"
+homepage "https://github.com/FreeCLI/shell-framework"
 targetName "shell-framework"
 
 configuration "library" {
