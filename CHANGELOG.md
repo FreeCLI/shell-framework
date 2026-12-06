@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### 2026-12-05
+
+- Renamed for FreeCLI: OpenShellOrg is now FreeCLI (freecli.org) and open-shell is now Plus Shell (`plush`); links point to github.com/FreeCLI and docs.freecli.org.
+
 ## 0.1.0 - 2026-10-26
 
 ### Rewrite in D with a C ABI
