@@ -1,5 +1,7 @@
 # Changelog
 
+See also: [FreeCLI Combined Changelog](https://docs.freecli.org/freecli/changelog.html).
+
 ## Unreleased
 
 ### 2026-12-05
